@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt/br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: white;
+            color: black;
+        }
+        body.alterarFundo{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="alterarTexto" onclick="alterarHTML()">Olá</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio at esse dolore saepe quibusdam pariatur maxime nulla in iure cum rerum, obcaecati quo. Quas, porro labore similique assumenda illo temporibus!</p>
+    <p id="verMais" onclick="verMais()">Ver Mais</p>
+</body>
+<script>
+    function alterar(){
+        let elemento = document.getElementById("alterarTexto")
+        elemento.innerText = "Olá mundo"
+    }
+    function alterarHTML(){
+        let elemento = document.getElementById("alterarTexto")
+        elemento.innerHTML = "<h1>Hello world!<h1>"
+    }
+    function verMais(){
+        let elemento = document.getElementById("verMais")
+        elemento.innerText = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio at esse dolore saepe quibusdam pariatur maxime nulla in iure cum rerum, obcaecati quo. Quas, porro labore similique assumenda illo temporibus!"
+        elemento.style.color ="purple"
+        elemento.style.backgroundColor = "blue"
+    }
+    function alterarFundo(){
+        document.body.classList.toggle("alterarFundo")
+    }
+</script>
+</html>

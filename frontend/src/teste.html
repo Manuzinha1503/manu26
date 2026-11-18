@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de texto</title>
+    <link rel="stylesheet" href="./teste.css"/>
+    <script src="./teste.js" defer></script>
+</head>
+<body>
+    <div id="menu">
+       
+        <button class="botao" onclick="negrito()" style="font-weight: bold;">N</button>
+        <button class="botao" onclick="italico()" style="font-style: italic;">I</button>
+        <button class="botao" onclick="sublinhado()" style="text-decoration: underline;">S</button>
+        
+        <button class="botao" onclick="habilitarMenu()">🎨</button>
+        <div id="menuCores" style="display: none;">
+        <button class="botao" onclick="alterarCor('black')">⬛</button>
+        <button class="botao" onclick="alterarCor('red')">🟥</button>
+        <button class="botao" onclick="alterarCor('orange')">🟧</button>
+        <button class="botao" onclick="alterarCor('yellow')">🟨</button>
+        <button class="botao" onclick="alterarCor('green')">🟩</button>
+        <button class="botao" onclick="alterarCor('blue')">🟦</button>
+        <button class="botao" onclick="alterarCor('purple')">🟪</button>
+        <label for="manuSeletor">Cor</label>
+        <input type="color" id="menuSeletor" value="#3498db" onclick="alterarCor(this.value)"/>    
+        </div>
+        <button class="botao" onclick="zoom('diminuir')">🔍</button>
+        <button class="botao" onclick="zoom('aumentar')">🔎</button>
+        <button class="botao" onclick="ligarLampada()">📴</button>
+        <div id="ligarLampada" style="display: none;">
+        <button class="botao" onclick="ligarLampada()"></button>
+        </div>
+        <button id="tema" class="botao" onclick="alterarTema()">🌑</button>
+        <select onchange="alterarFonte(this.value)">
+            <option value="arial">Arial</option>
+            <option value="roboto">Roboto</option>
+            <option value="timesnewroman"> Times New Roman</option>
+        </select>
+    <div id="folha">
+        <h1>Título</h1>
+        <p contenteditable="true" id="texto">Digite aqui</p>
+        <img id="lampada" src=""/>
+    </div>
+    </div>
+</body>
+</html>

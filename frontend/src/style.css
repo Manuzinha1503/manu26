@@ -1,0 +1,11 @@
+body{
+    background-color: pink;
+    color: black;
+}
+body.dark-mode{
+    background-color: purple;
+    color: azure;
+}
+.red{
+    color: red;
+}
