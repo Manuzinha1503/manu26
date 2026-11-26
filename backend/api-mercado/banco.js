@@ -1,20 +1,18 @@
-const{mysql, status500, status200} = require("./constantes")
-
-const conexao = mysql.createConnection({
+const{express, mysql,cors, app, porta, status200, status500} = require("./constantes")
+const conexao = mysql.createPool({
     host:"localhost",
     user:"root",
     password:"",
-    database:"mercado"
+    database:"mercado",
 })
-
-conexao.connect((erro)=>{
+conexao.getConnection((erro)=>{
     if(erro){
-        console.log(status500)// Erro 
+        console.log(status500)
     }
     else{
-        console.log(status200) // Ok
+        console.log(status200)
     }
 })
-module.exports = {
+module.exports={
     conexao
 }
